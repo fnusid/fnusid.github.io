@@ -1,6 +1,6 @@
 # fnusid.github.io
 
-Personal research site of **Sidharth** — PhD student, Soundability Lab, University of Michigan.
+Personal research site of **Sidharth** — PhD student, Computer Science & Engineering, University of Michigan.
 
 Plain static HTML/CSS/JS, no build step.
 

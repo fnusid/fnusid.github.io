@@ -98,7 +98,7 @@ window.SITE = {
     { org: "BrainChip Research", role: "Research Intern", dates: "Jun 2024 – Mar 2025", logo: "assets/img/logos/brainchip.png" }
   ],
   education: [
-    { org: "University of Michigan", role: "PhD, Computer Science & Engineering · Soundability Lab", note: "Advisor: Dhruv Jain · Collaborator: Hao-Wen Dong", dates: "2025 – ongoing", logo: "assets/img/logos/umich.png", fill: true },
+    { org: "University of Michigan", role: "PhD, Computer Science & Engineering", dates: "2025 – ongoing", logo: "assets/img/logos/umich.png", fill: true },
     { org: "University of Washington", role: "MS, Electrical Engineering", note: "Thesis: Decoding Pain: Statistical Identification of Biomarkers from Electrophysiological Signals", dates: "2023 – 2025", logo: "assets/img/logos/uw.png", fill: true },
     { org: "College of Engineering Trivandrum", role: "B.Tech, Electronics & Instrumentation · minor in Mathematics", note: "Thesis: Emotion Detection from EEG using Transfer Learning", dates: "2019 – 2023", logo: "assets/img/logos/cet.png" }
   ],
